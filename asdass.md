@@ -1,1 +1,1 @@
-!(asd)[./images/gh.png]
+!(asd)[images/gh.png]
