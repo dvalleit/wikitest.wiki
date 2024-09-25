@@ -1,1 +1,1 @@
-![asd](assets/githubvideo.mov)
+![asd](assets/sample.pdf)
