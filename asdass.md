@@ -1,1 +1,1 @@
-![asd](./.attachments/gh.png)
+![asd](images/gh.png)
