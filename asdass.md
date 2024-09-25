@@ -1,4 +1,4 @@
-[asd](assets/sample.pdf)
-[![qwe](images/gh.png)](assets/githubvideo.mov)
+[LINK](assets/sample.pdf.zip)
+
 
 
